@@ -1,0 +1,424 @@
+
+@media(max-width:1024px){ 
+    .vector__oval,
+    .problem,
+    .articles,
+    .decor__footer{
+        display: none;
+    }
+    #self-author
+    {
+    display: contents;
+    }
+    header, 
+    .footer__block{
+        gap: 20px;
+    }
+    .header__nav{
+        gap:16px;
+    }
+    .header{
+        padding: 0 32px;
+    }
+    .header__logo_links{
+        gap:32px;
+    }
+    .header__list{
+        gap:16px;
+    }
+    .hero__trancition{
+        margin-left: 32px;
+        gap:4px;
+    }
+    .unit_main{
+        width: 691px;
+    }
+    .hero{
+        flex-direction: row-reverse;
+        display: flex;
+        gap:24px;
+    }
+    #item,
+    #item_2{
+        display:none;
+    }
+    .side{
+        margin-right: 32px;
+    }
+    .side__card{
+        width: 222px;
+    }
+    .side__card_surprise{
+        width: 222px;
+    }
+    .footer__block{
+        margin: 0 32px;
+        width: 960px;
+    }
+    .self-author{
+        display: contents;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #2963A3;
+    }
+    .author__menu{
+        display: flex;
+        flex-direction: row;
+        align-items: baseline;
+    }
+}
+@media (max-width:768px){
+    header,
+    .footer__block{
+        gap: 20px;
+    }
+    .go_to_menu{
+        display: contents;
+        cursor: pointer;
+    }
+    .header{
+        padding: 0 20px;
+    }
+    .header__logo_links{
+        gap:32px;
+    }
+    .hero__trancition{
+        margin-left: 20px;
+        gap:4px;
+    }
+    .unit_main{
+        width: 691px;
+        margin-top: 54px;
+        margin-left: 0px;
+    }
+    .hero{
+        flex-direction: column-reverse;
+        display: flex;
+        gap:24px;
+        margin-left: 20px;
+    }
+    .side{
+        margin-right: 20px;
+    }
+    .side__card{
+        margin-top:0px;
+        width: 728px;
+        grid-template-rows: 230fr 121fr;
+        grid-template-columns: repeat(2, 178fr);
+        display: grid;
+    }
+    .vector__oval,
+    .problem,
+    .articles,
+    .decor__footer,
+    .header__list,
+    .header__btn{
+        display: none;
+    }
+    .footer__info{
+        height: 454px;
+    }
+    .footer__block{
+        margin: 0 20px;
+        grid-template-columns: 90fr 225fr;
+        display: grid;
+        width: 728px;
+    }
+    .footer__menu{
+        gap:30px;
+    }
+    #item,
+    #item_2{
+        display:none;
+    }
+    .text-connection{
+        width: 450px;
+    }
+    .line__last{
+        margin: 175px 0 0 20px ;
+        gap: 48px;
+    }
+
+}
+@media(max-width:414px){
+        header,
+        .footer__block{
+            gap: 20px;
+    
+        }
+        body{
+            font-size: 16px;
+        }
+        .go_to_menu{
+            display: contents;
+            cursor: pointer;
+        }
+        .header{
+            padding: 0 20px;
+        }
+        .header__logo_links{
+            gap:32px;
+        }
+        .hero__trancition{
+            display: block;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-left: 20px;
+            gap:4px;
+        }
+        .unit_main{
+            width: 374px;
+            margin-top: 54px;
+            margin-left: 0px;
+        }
+        .hero{
+            flex-direction: column-reverse;
+            display: flex;
+            gap:24px;
+            margin-left: 20px;
+        }
+        .hero__text{
+            font-size: 32px;
+            line-height: normal;
+        }
+        .woman{
+            flex-direction: column;
+        }
+        .woman__card{
+            width: 374px;
+            height: 380px;
+        }
+        .exercise-1{
+            margin-top: 55px;
+        }
+        .exercise-2{
+            margin-top: 240px;
+            padding:16px;
+        }
+        .exercise__content{
+            padding:16px;
+        }
+        .content-3{
+            flex-direction: column;
+            gap: 40px;
+            margin-bottom: 20px;
+        }
+        .content-3__card_img{
+            width: 374px;
+            height: 235px;
+
+        }
+        .hands{
+            flex-direction: column;
+        }
+        .side{
+            margin-right: 20px;
+        }
+        .side__card{
+            margin-top:0px;
+            width: 374px;
+            display: flex;
+        }
+        .card__water,
+        .anxiety__office{
+            width: 374px;
+            height: 207px;
+        }
+        .vector__oval,
+        .problem,
+        .articles,
+        .decor__footer,
+        .header__list,
+        .header__btn{
+            display: none;
+        }
+        .footer__info{
+            height: 746px;
+        }
+        .footer__block{
+            width: 375px;
+            margin: 0 20px;
+            flex-wrap: wrap;
+            display: flex;
+        }
+        .footer__menu{
+            gap:153px;
+        }
+        #item,
+        #item_2{
+            display:none;
+        }
+        .icon::nth-child(3){
+            order:3;
+        }
+        .text-connection{
+            width: 375px;
+        }
+        .line__last{
+            margin: 355px 0 0 20px ;
+            gap: 48px;
+        }
+        .line__last_info{
+            flex-direction: column;
+            gap: 24px;
+        }
+        .side__card_surprise {
+            width: 374px;
+        }
+}
+@media(max-width:320px){
+        header,
+        .footer__block{
+            gap: 20px;
+    
+        }
+        body{
+            font-size: 24px;
+        }
+        .go_to_menu{
+            display: contents;
+            cursor: pointer;
+        }
+        .header{
+            padding: 0 20px;
+        }
+        .header__logo_links{
+            gap:32px;
+        }
+        .hero__trancition{
+            margin-left: 20px;
+            gap:4px;
+            font-size: 12px;
+            display: block;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .unit_main{
+            width: 288px;
+            margin-top: 54px;
+            margin-left: 0px;
+        }
+        .hero{
+            flex-direction: column-reverse;
+            display: flex;
+            gap:24px;
+            margin-left: 20px;
+        }
+        .hero__text{
+            font-size: 24px;
+            line-height: normal;
+        }
+        .woman{
+            flex-direction: column;
+        }
+        .woman__card{
+            width: 288px;
+            height: 380px;
+
+        }
+        .exercise-1{
+            margin-top: 85px;
+        }
+        .exercise-2{
+            margin-top: 220px;
+            padding:16px;
+        }
+        .exercise__content{
+            padding:16px;
+        }
+        .content-3{
+            flex-direction: column;
+            gap:40px;
+        }
+        .content-3__card{
+            width: 288px;
+        }
+        .content-3__card_img{
+            width: 288px;
+            height: 235px;
+        }
+        .hands{
+            flex-direction: column;
+        }
+        .side{
+            margin-right: 20px;
+        }
+        .side__card{
+            margin-top:0px;
+            width: 288px;
+            display: flex;
+        }
+        .card__water,
+        .anxiety__office{
+            width:288px;
+            height:160px;
+        }
+        .vector__oval,
+        .problem,
+        .articles,
+        .decor__footer,
+        .header__list,
+        .header__btn{
+            display: none;
+        }
+        .footer__info{
+            height: 746px;
+        }
+        .footer__block{
+            width: 280px;
+            margin: 0 20px;
+            flex-wrap: wrap;
+            display: flex;
+            gap:10px;
+        }
+        .footer__menu{
+            gap:71px;
+        }
+        #item,
+        #item_2{
+            display:none;
+        }
+        .icon::nth-child(3){
+            order:3;
+        }
+        .text-connection{
+            width: 288px;
+        }
+        .line__last{
+            margin: 355px 0 0 20px ;
+            gap: 48px;
+        }
+        .line__last_info{
+            flex-direction: column;
+            gap: 24px;
+        }
+        .connection__link{
+            width: 288px;
+        }
+        .connection{
+            gap:24px;
+            width: 288px;
+        }
+        .connect__email_btn{
+            width: 64px;
+            height: 100%;
+            margin-left: -90px;
+        }
+        .connection__input{
+            width: 270px;
+        }
+        .networks{
+            margin-top: 20px;
+        }
+        .side__card_surprise{
+            width: 288px;
+        }
+        .element {
+            margin-top: 36px;
+            margin-bottom: 14px;
+        }
+}
